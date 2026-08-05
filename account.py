@@ -16,7 +16,3 @@ class account:
         print("total amount  =", self.balance)
 
     
-
-
-acc1  = account(10000,12345)
-acc1.debit(4000)
